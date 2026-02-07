@@ -1,0 +1,27 @@
+body {
+  background: linear-gradient(#ffb6c1, #ffe4e1);
+  font-family: 'Comic Sans MS', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+#contador {
+  font-size: 1.4em;
+  margin: 15px 0;
+  color: #ff4d6d;
+}
+
+.firma {
+  margin-top: 20px;
+  font-style: italic;
+}
