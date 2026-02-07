@@ -42,5 +42,40 @@ body {
   display: block;
   box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
+.accept-btn {
+  margin: 20px 0;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.accept-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.secret {
+  display: none;
+  margin-top: 15px;
+  font-size: 1.1em;
+  color: #ff4d6d;
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
 
