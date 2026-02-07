@@ -14,3 +14,7 @@ function actualizar() {
 
 setInterval(actualizar, 1000);
 actualizar();
+function aceptar() {
+  document.getElementById("secret").style.display = "block";
+}
+
