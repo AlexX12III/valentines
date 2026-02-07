@@ -25,3 +25,22 @@ body {
   margin-top: 20px;
   font-style: italic;
 }
+
+.big-invite {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #ff4d6d;
+  margin: 20px 0;
+  line-height: 1.4;
+}
+
+.valentine-img {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 20px;
+  margin: 15px auto;
+  display: block;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
